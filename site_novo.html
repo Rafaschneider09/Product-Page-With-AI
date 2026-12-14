@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Tailwind CSS loaded via CDN (scalable) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <title>Product Page</title>
+  <style>
+    /* Card styling – keeps it minimal and sophisticated */
+  </style>
+</head>
+<body class="bg-gray-100 flex flex-col items-center justify-center min-h-screen">
+  <!-- Product name at the top of the page -->
+  <h1 class="text-3xl font-bold mb-8 text-center">
+    My Sophisticated Product
+  </h1>
+
+  <!-- Centralized card container – will be filled by JavaScript -->
+  <div id="product-card"
+     class="max-w-2xl mx-auto my-16 p-8 bg-white rounded-lg shadow-lg border border-gray-300">
+  </div>
+
+  <script>
+    // Create an empty object that will hold the product information
+    const product = {
+        nome:"Arandela Floki",
+        categoria:"arandelas",
+        fabricante:"Starlux",
+        uso:"Interno",
+        soquete:"G9",
+        modelo:"GH-005",
+        voltagem:"bivolt",
+        potencia:"5 W",
+        cor:"Dourado",
+        temperatura:"3000k",
+        estoque:"1"
+    };
+
+    // Assign the product name to the empty object
+    product.nome = "Arandela Floki";
+
+    // Populate the card with content using the product name
+    const cardDiv = document.getElementById('product-card');
+    cardDiv.innerHTML = `
+      <div class="flex flex-col items-center">
+        <img src="https://via.placeholder.com/300x200" alt="Produto" class="w-full h-48 object-cover mb-4 rounded border border-gray-300">
+        <h2 class="text-2xl font-semibold mb-4">${product.nome}</h2>
+        <p class="text-gray-700">
+          A minimalist and elegant product displayed on a clean, centered card.
+        </p>
+      </div>
+    `;
+  </script>
+</body>
+</html>
